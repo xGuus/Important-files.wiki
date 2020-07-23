@@ -9,7 +9,7 @@
 * **Mascot Complete Logo Pink:** https://imgur.com/a/pvD4tpU
 
 **_Drawings2018:_**
-* **Little Dragosaur 2017:** https://imgur.com/a/JpfLsMj
+* **Little Dragosaur 2018:** https://imgur.com/a/JpfLsMj
 * **Mona Lisa 2018:** https://imgur.com/a/pWyIRST
 
 **_Designs2017:_**
