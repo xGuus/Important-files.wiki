@@ -8,6 +8,10 @@
 * **Pink Cat Mascot:** https://imgur.com/a/vNIBNN2
 * **Mascot Complete Logo Pink:** https://imgur.com/a/pvD4tpU
 
+**_Drawings2018:_**
+* **Little Dragosaur 2017:** https://imgur.com/a/JpfLsMj
+* **Mona Lisa 2018:** https://imgur.com/a/pWyIRST
+
 **_Designs2017:_**
 * **DeadPool With Cat Ears:** https://imgur.com/a/AGWP4z5
 * **Elliot Kubrow:** https://imgur.com/a/X18Al5O
